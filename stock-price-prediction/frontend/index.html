@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stock Price Prediction</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1> AI Stock Price Prediction</h1>
+
+        <p>
+            Predict next day stock closing prices
+            using Machine Learning
+        </p>
+
+        <button onclick="getPrediction()">
+            Predict Price
+        </button>
+
+        <div id="result"></div>
+
+        <img
+            src="../backend/plots/prediction_plot.png"
+            alt="Prediction Graph"
+        >
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

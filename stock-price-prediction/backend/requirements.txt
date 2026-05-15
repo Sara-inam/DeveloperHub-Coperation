@@ -1,0 +1,8 @@
+flask
+flask-cors
+yfinance
+pandas
+numpy
+matplotlib
+scikit-learn
+joblib

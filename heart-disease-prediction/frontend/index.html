@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Heart Disease Predictor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1> Heart Disease Checker</h1>
+
+  <form id="predictionForm">
+
+    <input type="number" id="age" placeholder="Age" required>
+
+    <select id="sex">
+      <option value="1">Male</option>
+      <option value="0">Female</option>
+    </select>
+
+    <!-- Chest Pain -->
+    <select id="cp">
+      <option value="0">No chest pain</option>
+      <option value="1">Mild pain</option>
+      <option value="2">Moderate pain</option>
+      <option value="3">Severe pain</option>
+    </select>
+
+    <input type="number" id="trestbps" placeholder="Blood Pressure (e.g. 120)" required>
+    <input type="number" id="chol" placeholder="Cholesterol (e.g. 200)" required>
+
+    <!-- Blood Sugar -->
+    <select id="fbs">
+      <option value="0">Normal blood sugar</option>
+      <option value="1">High blood sugar</option>
+    </select>
+
+    <!-- ECG -->
+    <select id="restecg">
+      <option value="0">Normal ECG</option>
+      <option value="1">Abnormal ECG</option>
+      <option value="2">Severe abnormal ECG</option>
+    </select>
+
+    <input type="number" id="thalch" placeholder="Max Heart Rate (e.g. 150)" required>
+
+    <!-- Exercise pain -->
+    <select id="exang">
+      <option value="0">No pain during exercise</option>
+      <option value="1">Pain during exercise</option>
+    </select>
+
+    <input type="number" step="0.1" id="oldpeak" placeholder="Oldpeak (e.g. 1.2)">
+
+    <!-- Slope -->
+    <select id="slope">
+      <option value="0">Upsloping (Normal)</option>
+      <option value="1">Flat (Medium risk)</option>
+      <option value="2">Downsloping (High risk)</option>
+    </select>
+
+    <!-- CA -->
+    <select id="ca">
+      <option value="0">No blocked vessels</option>
+      <option value="1">1 vessel blocked</option>
+      <option value="2">2 vessels blocked</option>
+      <option value="3">3 vessels blocked</option>
+    </select>
+
+    <!-- Thal -->
+    <select id="thal">
+      <option value="1">Normal blood flow</option>
+      <option value="2">Fixed defect</option>
+      <option value="3">Reversible defect</option>
+    </select>
+
+    <button type="submit">Check Heart Risk</button>
+
+  </form>
+  
+
+  <div id="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
